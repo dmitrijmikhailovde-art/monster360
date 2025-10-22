@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Object2VR project file  -->
+<object2vrconfig rev="20869" version="4.0.1a">
+  <object>
+    <input>
+      <images>
+        <image>
+          <orderid>0,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0984-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>1,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0985-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>2,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0986-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>3,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0987-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>4,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0988-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>5,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0989-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>6,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0990-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>7,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0991-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>8,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0992-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>9,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0993-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>10,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0994-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>11,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0995-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>12,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0996-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>13,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0997-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>14,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0998-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>15,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_0999-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>16,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1000-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>17,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1001-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>18,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1002-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>19,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1003-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>20,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1004-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>21,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1005-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>22,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1006-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>23,0,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1007-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>0,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1008-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>1,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1009-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>2,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1010-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>3,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1011-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>4,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1012-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>5,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1013-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>6,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1014-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>7,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1015-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>8,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1016-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>9,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1017-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>10,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1018-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>11,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1019-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>12,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1020-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>13,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1021-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>14,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1022-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>15,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1023-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>16,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1024-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>17,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1025-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>18,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1026-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>19,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1027-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>20,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1028-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>21,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1029-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>22,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1030-Photoroom.png</filename>
+        </image>
+        <image>
+          <orderid>23,1,0,0</orderid>
+          <filename>D:/360/Повтор/2x360 Auto Neu/24/Weiß/mehr Größe/IMG_1031-Photoroom.png</filename>
+        </image>
+      </images>
+      <columns>24</columns>
+      <rows>2</rows>
+      <states>1</states>
+      <animations>1</animations>
+      <type>images</type>
+      <sequencepattern>'image_'+ (row) + '_' + (column) + '.jpg'</sequencepattern>
+    </input>
+    <userdata>
+      <customprops/>
+    </userdata>
+    <control>
+      <startcolumn>0</startcolumn>
+      <startrow>0</startrow>
+      <startstate>0</startstate>
+      <type>grabber</type>
+      <wraphorizontal>1</wraphorizontal>
+      <reversehorizontal>0</reversehorizontal>
+      <wrapvertical>0</wrapvertical>
+      <reversevertical>0</reversevertical>
+      <swapverticalhorizontal>0</swapverticalhorizontal>
+      <allowzoom>1</allowzoom>
+      <zoomdefault>1</zoomdefault>
+      <zoommaxunit>factor</zoommaxunit>
+      <centerx>0</centerx>
+      <centery>0</centery>
+      <automovemode>0</automovemode>
+      <panmin>0</panmin>
+      <panmax>360</panmax>
+      <tiltmin>0</tiltmin>
+      <tiltmax>90</tiltmax>
+      <zoommax>1.1</zoommax>
+    </control>
+    <output>
+      <htmlcss>
+        <html>
+          <enabled>1</enabled>
+          <filename>output/index.html</filename>
+          <values>
+            <value id="bgcolor">#ffffff</value>
+            <value id="cachebust">true</value>
+            <value id="fitcover">false</value>
+            <value id="htmltitle">$(ut)</value>
+            <value id="jsxml">false</value>
+          </values>
+        </html>
+        <hotspottext/>
+        <hotspotstyle/>
+        <filename>output/object.xml</filename>
+        <tilewidth>1</tilewidth>
+        <imageformat>2</imageformat>
+        <leveltilefilename>tiles/c%c_l%r_%y_%x.webp</leveltilefilename>
+        <leveltilesize>2048</leveltilesize>
+        <background>1</background>
+        <backgroundcolor>#ffffff</backgroundcolor>
+        <quality>85</quality>
+        <skinfile>feather_orb Prob Horisontal.ggsk</skinfile>
+        <imagescaling>min</imagescaling>
+        <hideaboutbox>1</hideaboutbox>
+        <dblclickfullscreen>1</dblclickfullscreen>
+        <leveltile>
+          <width>1325</width>
+        </leveltile>
+      </htmlcss>
+    </output>
+    <basepath/>
+    <hotspots/>
+    <imageprocessing>
+      <crop>
+        <enable>1</enable>
+        <xpos>176</xpos>
+        <ypos>346</ypos>
+        <width>1325</width>
+        <height>1289</height>
+        <orientation>0</orientation>
+        <bgcolor>#ffffff</bgcolor>
+        <bgtransparent>0</bgtransparent>
+      </crop>
+      <levels/>
+      <sharpen>
+        <enable>1</enable>
+        <amount>180.3</amount>
+        <radius>2</radius>
+        <threshold>0</threshold>
+      </sharpen>
+      <masks/>
+      <transform>
+        <transform3d>
+          <translation/>
+          <rotation/>
+        </transform3d>
+      </transform>
+      <lastmodified>2025-08-12T22:57:43</lastmodified>
+      <guide>
+        <id>{e901012f-63da-403c-b66e-4d1238ab7abf}</id>
+        <horizontal>1</horizontal>
+        <position>0</position>
+        <unit>pixels</unit>
+        <mirrored>0</mirrored>
+        <locked>0</locked>
+      </guide>
+      <guide>
+        <id>{576a8539-6d46-490a-9709-163e41c1e1ce}</id>
+        <horizontal>0</horizontal>
+        <position>0</position>
+        <unit>pixels</unit>
+        <mirrored>0</mirrored>
+        <locked>0</locked>
+      </guide>
+      <guide>
+        <id>{eb55f986-f8e5-4305-a9fb-3aa1404bc016}</id>
+        <horizontal>1</horizontal>
+        <position>0</position>
+        <unit>pixels</unit>
+        <mirrored>0</mirrored>
+        <locked>1</locked>
+      </guide>
+    </imageprocessing>
+    <projectsettings>
+      <language>en-DE</language>
+      <translatehotspotmedia>1</translatehotspotmedia>
+      <translationspath>translations</translationspath>
+      <statestitles>View State 1</statestitles>
+      <translationsavailable>
+        <value id="Project">en-DE</value>
+      </translationsavailable>
+      <translationsnames>
+        <value id="Project">English</value>
+      </translationsnames>
+      <translationsenabled>
+        <value id="Project">true</value>
+      </translationsenabled>
+    </projectsettings>
+  </object>
+</object2vrconfig>
